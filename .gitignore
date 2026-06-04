@@ -1,0 +1,21 @@
+﻿# Environment
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Database
+*.db
+
+# Uploads
+backend/uploads/
+
+# Build files
+dist/
+build/

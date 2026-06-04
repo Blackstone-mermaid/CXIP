@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { margin:0; font-family:'DM Sans',system-ui,sans-serif; background:#F8F7FF; color:#1A1A2E; -webkit-font-smoothing:antialiased; }
+::-webkit-scrollbar { width:5px; height:5px; }
+::-webkit-scrollbar-track { background:#F4F3FF; }
+::-webkit-scrollbar-thumb { background:#D0CDFF; border-radius:8px; }
+
+@layer components {
+  .card     { @apply bg-white rounded-2xl shadow-card border border-border p-6; }
+  .btn      { @apply bg-primary text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-primary-dark transition-all duration-200 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2; }
+  .btn-ghost{ @apply bg-surface-alt text-tx-secondary font-medium px-4 py-2 rounded-xl hover:bg-border transition-all text-sm; }
+  .inp      { @apply w-full border border-border rounded-xl px-4 py-2.5 text-sm bg-white text-tx-primary placeholder-tx-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all; }
+  .badge-ok { @apply inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-ok-bg text-ok; }
+  .badge-bad{ @apply inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-bad-bg text-bad; }
+  .badge-warn{@apply inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-warn-bg text-warn; }
+  .badge-neu{ @apply inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-surface-alt text-tx-secondary; }
+}
